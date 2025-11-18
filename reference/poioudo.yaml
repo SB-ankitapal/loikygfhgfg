@@ -24,17 +24,12 @@ paths:
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/User'
-              examples:
-                Get User Alice Smith:
-                  value:
-                    id: 142
-                    firstName: Alice
-                    lastName: Smith
-                    email: alice.smith@gmail.com
-                    dateOfBirth: '1997-10-31'
-                    emailVerified: true
-                    signUpDate: '2019-08-24'
+                type: object
+                properties:
+                  ',kjyug':
+                    $ref: 'https://stoplight.io/api/v1/projects/persistentteams/noniatadl/nodes/models/model12233.yaml?mid=42025'
+                    x-stoplight:
+                      id: 4n4or86o5w242
         '404':
           description: User Not Found
       operationId: get-users-userId
