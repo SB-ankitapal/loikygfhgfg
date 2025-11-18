@@ -27,7 +27,7 @@ paths:
                 type: object
                 properties:
                   ',kjyug':
-                    $ref: 'https://stoplight.io/api/v1/projects/persistentteams/noniatadl/nodes/models/model12233.yaml?mid=42025'
+                    $ref: 'https://stoplight.io/api/v1/projects/persistentteams/noniatadl/nodes/models/model12233.yaml?mid=42052'
                     x-stoplight:
                       id: 4n4or86o5w242
         '404':
